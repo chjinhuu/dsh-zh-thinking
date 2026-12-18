@@ -16,3 +16,7 @@
 
 - [LYB926](https://github.com/LYB926)（#1）
 - [neilzx](https://github.com/neilzx)（#2）
+
+### 文档
+
+- README 增加 2026-12-18 的 `deepseek-v4.1-flash-1214` 三档推理等级（low / medium / high）多轮测试结果：三档均为中文主导，未观察到漂回英文。
